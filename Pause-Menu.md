@@ -6,4 +6,6 @@ The Pause Menu will be a book that appears on the left side of the screen. I wan
 * [Buttons](https://github.com/JamesAgerton/Ranger/wiki/Menu-Buttons) for page interactions
 * Various input widgets
   * Bar Select, Left/Right Select
-* Virtual Keypad for text entry with gamepad
+* Gamepad Input
+  * Virtual Keypad for text entry with gamepad
+  * Interface for input passing down
