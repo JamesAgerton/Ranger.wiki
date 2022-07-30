@@ -10,13 +10,17 @@ Because OnKeyDown only works while the widget is focused, most of the menu inter
 NOTE: Focus CANNOT be forced to stay on the one widget because text input boxes REQUIRE focus to accept keyboard input.
 
 At the moment, the interface consists of:
-* Nav_RightTab
-* Nav_LeftTab
+* Nav_RightTab - used to navigate between subpages on a page. IE, switching between tabs.
+* Nav_LeftTab - used to navigate between subpages on a page. IE, switching between tabs.
 * Nav_Right
 * Nav_Left
 * Nav_Up
 * Nav_Down
-* Nav_Accept
-* Nav_Back
+* Nav_Accept - used to interact with buttons
+* Nav_Back - used to retreat out of a page back to the main menu
 
 Which represent most actions required by a menu system.
+
+Current limitations of the system include:
+* Text Input is not implemented, need to test if keeping focus on the top widget is required.
+* Input is always consumed at the lowest point, if a widget does not pass down interface messages, then sub-widgets will not receive input.
