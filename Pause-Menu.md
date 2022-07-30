@@ -1,2 +1,9 @@
 The Pause Menu will be a book that appears on the left side of the screen. I want to be sure that all features of the menu are accessable using gamepad.
 
+# Requirements
+* Animations for opening/closing the menu
+* Tabs (side/top) for subpages
+* Buttons for page interactions
+* Various input widgets
+** Bar Select, Left/Right Select
+* Virtual Keypad for text entry with gamepad
