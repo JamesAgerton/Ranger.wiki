@@ -29,8 +29,9 @@ Next, every frame the tick target does several actions:
   * Action Phase: Perform the selected action
     * Once the action is complete, go back to decision phase
   * Victory/Defeat: Return true when combat is finished
-
-
+* Check for defeat: If all players are dead, switch to the defeat phase
+* Check for victory: If all enemies are dead, switch to the victory phase
+* Return false by default, indicating combat is still in progress
 
 
 
