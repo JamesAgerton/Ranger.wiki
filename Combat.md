@@ -10,5 +10,16 @@ Turn order will be defined with the speed stat, potentially (de)buffed by other 
 # Combat Component
 To control combat behaviour, I'll create a component that will manage behaviours during turn-based combat. A base component (Combat_Base) will be on ranger characters, allowing them to pick a spot in the turn order and move during combat, and take other basic actions during combat. A child component (Combat_Monster or something) will have all the advanced features that monsters can use, specifically abilities and the other extra stats that monsters have. By making one a child of the other, I can do a quick check on each actor to see if it has the base component and capture both the base component and its children.
 
-# Phases
-Combat has an order of operations and phases. First we'll gather all actors that will be included in combat (if they have a combat component, they can be included) (combat_base will include the absolute necessity for all combatants, and combat_monster will include all the shit a monster needs for fighting, that way I can source for the parent class and get both)
+## Combat_Base
+* Speed - stat for determining turn order
+* HP - All combatants have health
+
+
+# Combat Manager
+I'll create a single class/component to handle managing combat. This should be created and allocated when an encounter starts and deleted when combat is over. Victory and Defeat phases will be transitioned to when all enemies are dead or all players are dead, respectively.
+
+## Combat Manager Data
+* CombatantOrder - Array of characters in the fight
+* Player Party - Array of characters controlled by the player
+* Enemy Party - Array of characters controlled by the enemy ai
+* CombatPhase - Enum defining the state of the combat (Decision, Action, Victory, Defeat)
