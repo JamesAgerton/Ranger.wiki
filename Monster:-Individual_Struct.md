@@ -4,7 +4,7 @@ To spawn a monster every time, perfectly, I need to store all its various identi
 * Personality: 32 bit random integer used to define a bunch of other parts of the monster
 * NickName: Text name of the monster (default is species name)
 * HP_Current: Current health of the monster
-* Stats: The monster's current stats, used to determine things like max hp
+* [Stats](https://github.com/JamesAgerton/Ranger/wiki/Monster-Stats): The monster's current stats, used to determine things like max hp
 * Level/Exp
 * Ability: Enum value, gives certain extra abilities
 * Individual Values: Used for stat generation, randomly determined
