@@ -15,3 +15,4 @@ To spawn a monster every time, perfectly, I need to store all its various identi
 * Nature: Enum
 * Species Index: What line in the species datatable to pull species info from
 * Trust: Represents bond to trainer
+* Status Effects: poison, burn, freeze, etc
