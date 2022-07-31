@@ -18,8 +18,26 @@ To control combat behaviour, I'll create a component that will manage behaviours
 # Combat Manager
 I'll create a single class/component to handle managing combat. This should be created and allocated when an encounter starts and deleted when combat is over. Victory and Defeat phases will be transitioned to when all enemies are dead or all players are dead, respectively.
 
+First the manager populates the Party and Enemy arrays, and then adds each character to the turn order using the speed stat to order them. (in the case that speed matches, the lighter weight goes first: in the case that speed and weight match, the ally goes before the enemy) Then we can set the TickTarget to the first character in the CombatantOrder array.
+
+Next, every frame the tick target does several actions:
+* Phase switch-case
+  * Decision Phase: ask character to make a decision
+    * If the character has the stamina to perform an action, it can choose that action
+    * If a decision is made, move to the action phase
+    * If a decision can't be made (no more stamina) then move to the next character in the turn order
+  * Action Phase: Perform the selected action
+    * Once the action is complete, go back to decision phase
+  * Victory/Defeat: Return true when combat is finished
+
+
+
+
+
 ## Combat Manager Data
 * CombatantOrder - Array of characters in the fight
 * Player Party - Array of characters controlled by the player
 * Enemy Party - Array of characters controlled by the enemy ai
 * CombatPhase - Enum defining the state of the combat (Decision, Action, Victory, Defeat)
+* TickTarget - A pointer to which combatant in the CombatantOrder array is currently doing their turn
+
