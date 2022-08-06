@@ -16,3 +16,6 @@ $$P(Capture) = \frac{a}{255}$$
 
 ## Lasso Minigame
 The Lasso Minigame would operate much like the fishing minigame in stardew valley, where you have to manage the pressure on the line to prevent breaking or losing grip on the line. You would essentially press a key or feather the trigger to pull on the lasso and keep pressure up. Your goal would be to keep the pressure in the "sweet spot" which might be effected by the species "catch rate" stat. Because I'm imagining the lassos as something looking like the lasso of truth, maybe it glows brighter in the sweet spot.
+
+### Charging?
+I'm considering certain fail conditions resulting in the monster charging at you, requiring a dodge roll. But I'm not sure this fits with the theme or feel I want the game to have, it suddenly requires fast reactions when most of the rest of the game is slower and more about planning/thinking out your actions.
