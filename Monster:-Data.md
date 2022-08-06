@@ -3,8 +3,11 @@ To spawn a monster every time, perfectly, I need to store all its various identi
 # Struct Data
 * Personality: 32 bit random integer used to define a bunch of other parts of the monster
 * NickName: Text name of the monster (default is species name)
-* HP_Current: Current health of the monster
+* Combat Stats: Stats used in combat
 * [Stats](https://github.com/JamesAgerton/Ranger/wiki/Monster-Stats): The monster's current stats, used to determine things like max hp
+* Individual Values: Used for stat generation, randomly determined
+* Trained Values: Similar to IVs, added on top of IVs
+* Trust: Represents bond to trainer
 * Level/Exp
 * Ability: Enum value, gives certain extra abilities
 * Individual Values: Used for stat generation, randomly determined
@@ -15,4 +18,3 @@ To spawn a monster every time, perfectly, I need to store all its various identi
 * Nature: Enum
 * Species Index: What line in the species datatable to pull species info from
 * Trust: Represents bond to trainer
-* Status Effects: poison, burn, freeze, etc
