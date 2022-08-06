@@ -13,6 +13,8 @@ All these stats can effect combat
 ## Determining Other Stats
 ((((BASE * 2) + (IV) + (TV / 4) * LVL) / 100) + 5) * Nature = Stat
 
+## Glossary
+
 BASE = the stat listed on the species entry
 
 IV = Initial Value, random value at first generation
