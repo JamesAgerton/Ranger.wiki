@@ -42,3 +42,8 @@ Next, every frame the tick target does several actions:
 * CombatPhase - Enum defining the state of the combat (Decision, Action, Victory, Defeat)
 * TickTarget - A pointer to which combatant in the CombatantOrder array is currently doing their turn
 
+## Cooperative Battle
+If any player initiates battle with an enemy party (wild monsters, npcs), then if another player is close enough they can join in the battle to assist you.
+
+## Duel
+If a player initiates battle with another player.
