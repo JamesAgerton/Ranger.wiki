@@ -14,7 +14,7 @@ Ranger will be an open world monster catching adventure game. I'd like it to be 
 
 ## [Worldbuilding](https://github.com/JamesAgerton/Ranger/wiki/Worldbuilding)
 
-# Combat
+# [Combat](https://github.com/JamesAgerton/Ranger/wiki/Combat)
 
 # Monsters
 
