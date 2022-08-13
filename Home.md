@@ -3,10 +3,9 @@ This will now be where I keep my design docs!
 Ranger will be an open world monster catching adventure game. I'd like it to be laid back and lighthearted in tone, with story themes around science and environmental awareness. I imagine playing it on the couch with a controller.
 
 # Menu Pages
-
 * [Gamepad Input](https://github.com/JamesAgerton/Ranger/wiki/Menu-Gamepad-Input)
 * [Menu Tabs](https://github.com/JamesAgerton/Ranger/wiki/Menu-Tabs)
-
+* [Menu Buttons](https://github.com/JamesAgerton/Ranger/wiki/Menu-Buttons)
 
 # Environment Pages
 
