@@ -1,3 +1,5 @@
+<img src="https://cdn.discordapp.com/attachments/576629036760039426/970493965344342056/NP_F.png" height="500" />
+
 # Appearance
 Player should be able to adjust appearance:
 * Facial features (which sprites to use for facial expressions)
