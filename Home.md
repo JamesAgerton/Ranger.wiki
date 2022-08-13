@@ -9,6 +9,8 @@ Ranger will be an open world monster catching adventure game. I'd like it to be 
 
 # Environment Pages
 
+* [Character](https://github.com/JamesAgerton/Ranger/wiki/Character)
+
 ## Mechanics
 * [The Sky](https://github.com/JamesAgerton/Ranger/wiki/The-Sky)
 
