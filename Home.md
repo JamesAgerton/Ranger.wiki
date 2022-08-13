@@ -20,6 +20,8 @@ Ranger will be an open world monster catching adventure game. I'd like it to be 
 # [Combat](https://github.com/JamesAgerton/Ranger/wiki/Combat)
 
 # Monsters
+* [Monster Stats](https://github.com/JamesAgerton/Ranger/wiki/Monster-Stats)
+*
 
 ## Encyclopedia
 List of Terraformic pages
