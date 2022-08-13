@@ -1,8 +1,11 @@
+# Celestial Clock
+I think I need a central clock to base the celestial movement on. That way I can scroll a number to get back to daytime, or just let it ride. I could even have dates maybe?
+
 # Sun
 Easy peasy, use a strong Directional Light as the first atmospheric light (index 0). Be sure to add the Per Pixel Atmospheric Transmittance to let celestial objects be illuminated. Such as the moon.
 
 ## Eclipses
-Moon shadow is an issue
+Moon shadow is an issue, make sure the lights are set as moveable objects. Should there be eclipses? Should the eclipses be a programmed event or a natural result of celestial movement? Maybe both? I could probably program it to do eclipses on demand.
 
 # Moon
 Less easy peasy. I want the moon to orbit, and also effect the lighting of the world. 
