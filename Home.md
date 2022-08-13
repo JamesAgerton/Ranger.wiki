@@ -6,6 +6,7 @@ Ranger will be an open world monster catching adventure game. I'd like it to be 
 * [Gamepad Input](https://github.com/JamesAgerton/Ranger/wiki/Menu-Gamepad-Input)
 * [Menu Tabs](https://github.com/JamesAgerton/Ranger/wiki/Menu-Tabs)
 * [Menu Buttons](https://github.com/JamesAgerton/Ranger/wiki/Menu-Buttons)
+* [Pause Menu](https://github.com/JamesAgerton/Ranger/wiki/Pause-Menu)
 
 # Environment Pages
 
